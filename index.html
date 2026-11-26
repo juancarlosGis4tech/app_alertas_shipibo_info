@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipibo · Política de privacidad</title>
+<meta name="description" content="Política de privacidad de la aplicación Shipibo (com.gis4tech.shipibo).">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1d1b22; --muted: #5d5868; --accent: #4b0c99; --line: #e6e2ee; --card: #f7f5fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15131a; --fg: #ece9f2; --muted: #a8a2b5; --accent: #b99aff; --line: #2e2a38; --card: #1d1a24; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  header { border-bottom: 1px solid var(--line); padding-bottom: 20px; margin-bottom: 28px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 6px; }
+  h1 span { color: var(--accent); }
+  h2 { font-size: 1.2rem; margin: 34px 0 10px; }
+  p, li { color: var(--fg); }
+  .meta { color: var(--muted); margin: 0; font-size: .95rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin: 6px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { background: var(--card); }
+  .wrap { overflow-x: auto; }
+  a { color: var(--accent); }
+  .box { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Política de privacidad de <span>Shipibo</span></h1>
+    <p class="meta">Aplicación Android <code>com.gis4tech.shipibo</code> · Última actualización: 26 de noviembre de 2026</p>
+  </header>
+
+  <p>Shipibo es una aplicación de recogida de datos y alertas de emergencia para comunidades, basada en el software libre ODK Collect. Esta política explica qué información trata la aplicación, para qué la usa y qué opciones tienes.</p>
+
+  <div class="box">
+    <strong>En resumen:</strong> la aplicación guarda en tu teléfono los formularios que rellenas y los envía al servidor que configura la organización responsable del proyecto. Usa tu ubicación, cámara y micrófono solo cuando un formulario lo necesita. No muestra publicidad y no vende tus datos.
+  </div>
+
+  <h2>1. Responsable</h2>
+  <p>La aplicación la publica <strong>gis4tech</strong>. Para cualquier consulta sobre privacidad puedes escribir a <a href="mailto:juancarlos_gq@gis4tech.com">juancarlos_gq@gis4tech.com</a>.</p>
+  <p>Los datos de los formularios pertenecen a la organización o proyecto que los recoge y que configura el servidor de destino. Esa organización decide qué preguntas se hacen y cómo se usan las respuestas.</p>
+
+  <h2>2. Qué datos se tratan y para qué</h2>
+  <div class="wrap">
+  <table>
+    <tr><th>Dato</th><th>Uso</th></tr>
+    <tr><td>Respuestas de los formularios</td><td>Registrar alertas, incidentes y la información que pide cada formulario. Se guardan en el teléfono y se envían al servidor del proyecto.</td></tr>
+    <tr><td>Ubicación precisa (GPS)</td><td>Registrar dónde ocurre una alerta o recoger puntos, líneas y áreas en un mapa. Si un formulario lo requiere, la ubicación puede registrarse mientras el formulario está abierto, también en segundo plano, con una notificación visible.</td></tr>
+    <tr><td>Fotos, vídeo y audio</td><td>Adjuntar evidencias a un formulario cuando el usuario decide hacer una foto o una grabación.</td></tr>
+    <tr><td>Datos de identificación opcionales</td><td>Nombre de usuario, teléfono o correo que el usuario puede escribir en los ajustes para identificar quién envía los formularios.</td></tr>
+    <tr><td>Credenciales del servidor</td><td>Usuario y contraseña del servidor del proyecto, guardados en el teléfono para poder enviar los formularios.</td></tr>
+    <tr><td>Datos técnicos y de uso</td><td>Estadísticas anónimas de uso e informes de errores (modelo de dispositivo, versión de Android, fallos de la aplicación) para mejorar su funcionamiento.</td></tr>
+  </table>
+  </div>
+
+  <h2>3. Permisos del teléfono</h2>
+  <ul>
+    <li><strong>Ubicación:</strong> solo para preguntas de ubicación o mapas en los formularios.</li>
+    <li><strong>Cámara y micrófono:</strong> solo cuando haces una foto, un vídeo o una grabación de audio.</li>
+    <li><strong>Notificaciones:</strong> para avisar de envíos, actualizaciones de formularios y del registro de ubicación en segundo plano.</li>
+    <li><strong>Internet:</strong> para descargar formularios, enviar respuestas y cargar mapas.</li>
+  </ul>
+  <p>Puedes retirar cualquier permiso en cualquier momento desde los ajustes de Android.</p>
+
+  <h2>4. Con quién se comparten los datos</h2>
+  <ul>
+    <li><strong>Servidor del proyecto:</strong> los formularios se envían al servidor configurado en la aplicación. Por defecto es KoboToolbox (<a href="https://www.kobotoolbox.org/privacy/" rel="noopener">política de privacidad de KoboToolbox</a>), pero la organización del proyecto puede usar otro.</li>
+    <li><strong>Google Firebase (Analytics y Crashlytics):</strong> recibe estadísticas de uso e informes de errores. No se envían las respuestas de los formularios. Puedes desactivarlas desmarcando la opción <em>«Recolectar datos de uso anónimos»</em> en los ajustes de la aplicación (sección <em>Metadatos del formulario</em>). Más información en la <a href="https://policies.google.com/privacy" rel="noopener">política de privacidad de Google</a>.</li>
+    <li><strong>Proveedores de mapas</strong> (OpenStreetMap, USGS, Carto): al ver un mapa, el teléfono descarga las imágenes del mapa de la zona que se muestra.</li>
+  </ul>
+  <p>No vendemos datos personales, no los usamos para publicidad y la aplicación no muestra anuncios.</p>
+
+  <h2>5. Conservación y seguridad</h2>
+  <p>Los formularios permanecen en el teléfono hasta que se envían y, según la configuración del proyecto, pueden borrarse automáticamente después del envío. Los envíos al servidor se hacen mediante conexiones cifradas (HTTPS). Al desinstalar la aplicación se eliminan los datos guardados por ella en el teléfono.</p>
+
+  <h2>6. Tus derechos</h2>
+  <p>Puedes solicitar el acceso, la rectificación o la eliminación de tus datos personales escribiendo al correo de contacto. Si los datos están en el servidor de un proyecto, te ayudaremos a contactar con la organización responsable de ese proyecto.</p>
+
+  <h2>7. Menores</h2>
+  <p>La aplicación está pensada para su uso por personas adultas y organizaciones comunitarias. No está dirigida a menores de 13 años.</p>
+
+  <h2>8. Cambios en esta política</h2>
+  <p>Si cambiamos esta política, publicaremos la nueva versión en esta misma página con su fecha de actualización.</p>
+
+  <footer>Shipibo · gis4tech · <a href="mailto:juancarlos_gq@gis4tech.com">juancarlos_gq@gis4tech.com</a></footer>
+</main>
+</body>
+</html>
